@@ -1,0 +1,26 @@
+#proyectos {
+    color: #ffae00;
+}
+.FondoOscuro {
+    background-color: #333;
+    color: #fff;
+}
+.FuenteRoja {
+    color: red;
+}
+.FuenteVerde {
+    color: green;
+}
+
+h1 {
+   font-size: 50px;
+   color: #001aff;
+   background-color: #fd0000;
+   padding: 35px;
+}
+
+section {
+    font-size: 40px;
+    background-color: #2f692f;
+    padding: 15px;
+}
